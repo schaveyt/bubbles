@@ -28,7 +28,7 @@ var apiKey = "ADD-API-KEY-HERE";
 var baseUrl = "https://router.requesty.ai/v1";
 var modelId = "openai/gpt-5-mini-2025-08-07";
 
-// var apiKey = "AIzaSyCnAtcxy_IZcBZbEk73HhxzX-LwCl60X0o"
+// var apiKey = "ADD-API-KEY-HERE"
 // var baseUrl = "https://generativelanguage.googleapis.com/v1beta/openai/"
 // var modelId = "gemini-2.0-flash"
 
