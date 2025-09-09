@@ -14,7 +14,14 @@
 		"vscode": {
 			"settings": {},
 			"extensions": [
-				"streetsidesoftware.code-spell-checker"
+				"streetsidesoftware.code-spell-checker",
+				"saoudrizwan.claude-dev",
+				"ms-dotnettools.csdevkit",
+				"mhutchie.git-graph",
+				"yzhang.markdown-all-in-one",
+				"bierner.markdown-mermaid",
+				"davidanson.vscode-markdownlint",
+				"johnpapa.vscode-peacock"
 			]
 		}
 	},
